@@ -1,0 +1,12 @@
+{
+    "name": "jmtaglelahorra/weather-app",
+    "description": "Simple weahter app from php-fundamentals from laravel.",
+    "require": {
+        "guzzlehttp/guzzle": "^7.10"
+    },
+    "autoload": {
+        "psr-4": {
+            "Jmtaglelahorra\\WeatherApp\\": "src/"
+        }
+    }
+}
