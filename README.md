@@ -6,3 +6,5 @@ To run the project, use the comands on the terminal:
 ```
 php weather.php <city>
 ```
+---
+# This weather application was also developed using ```composer init```
